@@ -45,7 +45,7 @@ button { font: inherit; color: inherit; cursor: pointer; }
     border-bottom: 1px solid var(--line);
 }
 .site-header .wrap { display: flex; align-items: center; justify-content: space-between; height: 56px; }
-.logo { font-weight: 600; font-size: 1.05rem; letter-spacing: .2px; color: var(--lilac-deep); }
+.logo { font-weight: 600; font-size: 1rem; letter-spacing: .2px; color: var(--lilac-deep); }
 .logo:hover { color: var(--ink); }
 nav { display: flex; gap: 1.6rem; }
 nav a { font-size: .875rem; font-weight: 500; color: var(--ink-soft); position: relative; padding: 4px 0; transition: color .2s; }
