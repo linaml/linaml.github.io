@@ -76,13 +76,13 @@ section { padding: 40px 0; }
 .tint { background: var(--cream-deep); }
 .sec-head { display: flex; align-items: baseline; justify-content: space-between; gap: 1rem; margin-bottom: 1.2rem; }
 h2 { font-size: 1.45rem; font-weight: 700; letter-spacing: -.2px; }
-.sec-note { font-size: .85rem; color: var(--ink-soft); }
+.sec-note { font-size: .8rem; color: var(--ink-soft); }
 
 /* ===== Experience ===== */
 .entry { border-left: 3px solid var(--gold); padding-left: 1.1rem; }
 .entry-top { display: flex; justify-content: space-between; align-items: baseline; flex-wrap: wrap; gap: .25rem 1rem; }
 .entry h3 { font-size: 1.1rem; font-weight: 600; }
-.entry .when { font-size: .85rem; color: var(--lilac-deep); white-space: nowrap; }
+.entry .when { font-size: .8rem; color: var(--lilac-deep); white-space: nowrap; }
 .entry .where { font-size: .92rem; color: var(--ink-soft); }
 .entry ul { margin: .6rem 0 .8rem; padding-left: 1.1rem; font-size: .95rem; }
 .entry li { margin-bottom: .2rem; }
@@ -91,7 +91,7 @@ h2 { font-size: 1.45rem; font-weight: 700; letter-spacing: -.2px; }
 .link-btn {
     display: inline-flex; align-items: center; gap: .4rem;
     background: none; border: none; padding: 0;
-    font-size: .88rem; font-weight: 600; color: var(--lilac-deep);
+    font-size: .8rem; font-weight: 600; color: var(--lilac-deep);
     border-bottom: 1.5px solid var(--lilac-deep);
     transition: color .2s, border-color .2s;
 }
@@ -109,7 +109,7 @@ h2 { font-size: 1.45rem; font-weight: 700; letter-spacing: -.2px; }
 .card img { width: 76px; height: 76px; object-fit: contain; transition: transform .35s var(--ease); }
 .card:hover img { transform: rotate(6deg) scale(1.05); }
 .card h3 { font-size: .98rem; font-weight: 600; line-height: 1.3; }
-.card p { font-size: .82rem; color: var(--ink-soft); line-height: 1.45; margin-top: 2px; }
+.card p { font-size: .8rem; color: var(--ink-soft); line-height: 1.45; margin-top: 2px; }
 .card.side { background: transparent; border-style: dashed; }
 
 .tags { display: flex; flex-wrap: wrap; gap: 5px; margin-top: 8px; }
@@ -121,7 +121,7 @@ h2 { font-size: 1.45rem; font-weight: 700; letter-spacing: -.2px; }
 .edu-row { display: grid; grid-template-columns: 1fr auto; gap: 2px 1rem; }
 .edu-row h3 { font-size: 1rem; font-weight: 600; }
 .edu-row .when { font-size: .85rem; color: var(--lilac-deep); white-space: nowrap; }
-.edu-row p { grid-column: 1 / -1; font-size: .88rem; color: var(--ink-soft); }
+.edu-row p { grid-column: 1 / -1; font-size: .8rem; color: var(--ink-soft); }
 .edu-row p b { color: var(--ink); font-weight: 600; }
 
 /* ===== Toolbox ===== */

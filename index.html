@@ -63,7 +63,7 @@
                     <li>Analysed temporal context, PCA and electrode importance (SHAP, Destrieux atlas). Collaboration ongoing on phoneme and word classification.</li>
                     <li>Limit: reconstructed audio is not yet intelligible. Ongoing work on phoneme and word classification with the supervisors.</li>
                 </ul>
-                <button class="link-btn" data-open="valencia">Read more and report →</button>
+                <button class="link-btn" data-open="valencia">Read the report</button>
             </article>
         </div>
     </section>
@@ -73,6 +73,30 @@
         <div class="wrap reveal">
             <div class="sec-head"><h2>Projects</h2><span class="sec-note">Click a flower for details and the report</span></div>
             <div class="cards">
+                <button class="card" data-open="dino">
+                    <img src="img/green.png" alt="">
+                    <div>
+                        <h3>Apocryphe - The Game </h3>
+                        <p> Literary game based on LLM text generation.</span></p>
+                        <div class="tags"><span class="tag">Scraping</span><span class="tag">SQLite</span><span class="tag">Generative AI</span><span class="tag">Docker</span></div>
+                    </div>
+                </button>
+                <button class="card" data-open="polyps">
+                    <img src="img/white.png" alt="">
+                    <div>
+                        <h3>Clinical Data Integration</h3>
+                        <p>22 polyp databases unified into one queryable knowledge graph.</p>
+                        <div class="tags"><span class="tag">ETL</span><span class="tag">RDF</span><span class="tag">SPARQL</span><span class="tag">MkDocs</span></div>
+                    </div>
+                </button>
+                <button class="card" data-open="agents">
+                    <img src="img/yellow.png" alt="">
+                    <div>
+                        <h3>Conversational Agent Evaluation <span class="tag status">Ongoing</span></h3>
+                        <p>Stress-testing customer-service agents against adversarial and uncooperative user personas.</p>
+                        <div class="tags"><span class="tag">LLM Evaluation</span><span class="tag">Agents</span><span class="tag">Python</span></div>
+                    </div>
+                </button>
                 <button class="card" data-open="nlp">
                     <img src="img/pink.png" alt="">
                     <div>
@@ -84,17 +108,9 @@
                 <button class="card" data-open="ted">
                     <img src="img/orange.png" alt="">
                     <div>
-                        <h3>Can you plan a TED Talk's virality?</h3>
+                        <h3>TED Talk Virality Prediction</h3>
                         <p>7,300 scraped talks, a leakage-safe pipeline and an XGBoost model.</p>
-                        <div class="tags"><span class="tag">Python</span><span class="tag">Web scraping</span><span class="tag">XGBoost</span></div>
-                    </div>
-                </button>
-                <button class="card" data-open="polyps">
-                    <img src="img/white.png" alt="">
-                    <div>
-                        <h3>Clinical Data Integration</h3>
-                        <p>22 polyp databases unified into one queryable knowledge graph.</p>
-                        <div class="tags"><span class="tag">ETL</span><span class="tag">RDF</span><span class="tag">SPARQL</span></div>
+                        <div class="tags"><span class="tag">Python</span><span class="tag">Web scraping</span><span class="tag">XGBoost</span><span class="tag">EDA</span></div>
                     </div>
                 </button>
                 <button class="card" data-open="bird">
@@ -105,22 +121,7 @@
                         <div class="tags"><span class="tag">Audio</span><span class="tag">librosa</span><span class="tag">scikit-learn</span></div>
                     </div>
                 </button>
-                <button class="card" data-open="dino">
-                    <img src="img/green.png" alt="">
-                    <div>
-                        <h3>Were t-rexes green?  <span class="tag status">Ongoing</span></h3>
-                        <p>Animal image generation from skeleteons.</span></p>
-                        <div class="tags"><span class="tag">Computer vision</span><span class="tag">Generative AI</span><span class="tag">Data Curation</span></div>
-                    </div>
-                </button>
-                <button class="card" data-open="agents">
-                    <img src="img/yellow.png" alt="">
-                    <div>
-                        <h3>Conversational Agent Evaluation <span class="tag status">Ongoing</span></h3>
-                        <p>Stress-testing customer-service agents against adversarial and uncooperative user personas.</p>
-                        <div class="tags"><span class="tag">LLM Evaluation</span><span class="tag">Agents</span><span class="tag">Python</span></div>
-                    </div>
-                </button>
+                
                 
             </div>
         </div>
@@ -211,7 +212,7 @@ const PROJECTS = {
         lead: 'Research internship at Universitat Politècnica de València, on a public Dutch word-production dataset.',
         points: [
         ],
-        report: 'reports/valencia-seeg-report.pdf', code: null
+        play:null, link:null, report: 'reports/valencia-seeg-report.pdf', code: null
     },
     nlp: {
         title: 'Style & Sentiment Classification',
@@ -224,7 +225,7 @@ const PROJECTS = {
             'Style: CamemBERT-large reaches F1 0.73 vs. 0.68 for the SVM and 0.52 for the Bi-LSTM.',
             'Sentiment: the SVM matches DistilBERT (F1 around 0.91-0.92) at a far lower computational cost.'
         ],
-        report: 'reports/nlp-style-sentiment-report.pdf', code: null
+        play:null, link: null, report: 'reports/nlp-style-sentiment-report.pdf', code: null
     },
     ted: {
         title: 'Can You Plan TED Talk Virality? ',
@@ -237,7 +238,7 @@ const PROJECTS = {
             'XGBoost recalls 73% of viral talks, with an F1 2.9* better than random (PR-AUC 0.21): a hard problem, evaluated honestly.',
             'Cumulative-gain curve and editorial recommendations.'
         ],
-        report: 'reports/ted-virality-report.pdf', code: null
+        play:null, link: null, report: 'reports/ted-virality-report.pdf', code: null
     },
     polyps: {
         title: 'Clinical Data Integration Platform',
@@ -249,7 +250,7 @@ const PROJECTS = {
             'Indexing brings queries from tens of minutes down to 50-370 ms.',
             'Integration guide to add new data sources.'
         ],
-        report: 'reports/polyps-integration-report.pdf', code: null
+        play:null, link: 'https://castorinette.github.io/Documentation_Polyps/1_index/', report: 'reports/polyps-integration-report.pdf', code: null
     },
     bird: {
         title: 'BirdCLEF+ 2026',
@@ -261,7 +262,7 @@ const PROJECTS = {
             'One-vs-Rest classifiers (logistic regression, Random Forest, Gradient Boosting) with a tuned decision threshold.',
             'Best model: Random Forest, micro-F1 0.42. Rare species stay hard (macro-F1 around 0.02).'
         ],
-        report: 'reports/birdclef-report.pdf', code: 'https://github.com/linaml/birdclef-2026-ml'
+        play:null, link: null, report: 'reports/birdclef-report.pdf', code: 'https://github.com/linaml/birdclef-2026-ml'
     },
     agents: {
             title: 'Conversational AI Agent Evaluation',
@@ -271,16 +272,18 @@ const PROJECTS = {
                 'Building a new evaluation methodology across retail, airline, and telecom environments on top of τ²-Bench.',
                 'Designing a multi-model evaluation pipeline (Python, LiteLLM, pytest) to measure reliability and policy adherence across realistic customer-service tasks.'
             ],
-            report: null, code: null
+            play:null, link: null, report: null, code: null
         },
     dino: {
-        title: 'Were t-rexes green?',
-        tags: ['Computer vision', 'Generative AI', 'Dataset Curation', 'Ongoing'],
-        lead: ' Animal image generation from skeleteons',
-        points : ['What happens if we feed a model with skeleteon representation along with the animals appearance? Can it learn what other animals look like without having ever seen one?',
-        'Current work: dataset curation (creating 3D models for each animal )' ],
-        
-        report: null, code: null
+        title: 'Apocryphe - The Game',
+        tags: ['NLP', 'PyTorch', 'Hugging Face', 'scikit-learn'],
+        lead: 'Literary game based on LLM text generation',
+        points: [
+            'Built a literary database (21 books, XVIth-XXth c.) by scraping via the Wikisource API, with cleaning and sentence segmentation (Python, BeautifulSoup, re, SQLite)',
+            'Pastiche generation through LLM calls (Groq API), with length constraints and automated quality checks before database insertion.',
+            'Full-stack application deployed to production: FastAPI REST API, SQLite persistence, React/TypeScript interface,'
+        ],
+        play: 'https://apocryphe.cloud.run/', link: null, report: null, code: 'https://github.com/linaml/apocryphe/'
     }
 };
 
@@ -296,6 +299,16 @@ function openModal(key) {
     $('m-points').innerHTML = p.points.map(x => '<li>' + x + '</li>').join('');
 
     const actions = $('m-actions'); actions.innerHTML = '';
+    if (p.play) {
+        const a = document.createElement('a');
+        a.href = p.play; a.target = '_blank' ; a.rel = 'noopener noreferrer' ; a.textContent = 'Play ↗'
+        actions.appendChild(a)
+    }
+    if (p.link) {
+        const a = document.createElement('a');
+        a.href = p.link; a.target = '_blank' ; a.rel = 'noopener noreferrer' ; a.textContent = 'Documentation ↗'
+        actions.appendChild(a)
+    }
     if (p.report) {
         const b = document.createElement('button');
         b.className = 'link-btn'; b.textContent = 'Read the report ↓';
